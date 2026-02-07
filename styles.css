@@ -18,7 +18,7 @@ body, html {
     padding: 1rem;
     margin: auto;
     max-width: 1200px;
-    color:#5d0441;
+    color:#a90707;
 }
 
 .header__left-column {
@@ -65,14 +65,14 @@ body, html {
 .header__logo__image {
     width: 2rem;
     height: 2rem;
-    border-radius: 1rem;
+    border-radius: 0.3rem;
 }
 
 .header__logo__text {
     margin-left: 0.3rem;
     font-size: 1.4rem;
     padding-top: 0.25rem;
-    font-weight: 200;
+    font-weight: 500;
 }
 
 .header__right-column {
@@ -92,11 +92,12 @@ body, html {
 }
 
 .header__right-column i {
-    color: #1914c4;
+    color: #4034ae;
     font-size: 1.7rem;
 }
 
 .header__right-column i:hover {
+    color: #1f08ef;
     cursor:pointer;
 }
 
@@ -133,14 +134,14 @@ body, html {
 }
 
 .nav__link {
-    color: #d53636;
-    font-weight: bold;
-    font-size: 27px;
+    color: #e40d92;
+    font-weight: 1000;
+    font-size: 29px;
     text-decoration:none;
 }
 
 .nav__link:hover {
-    color:#f80b0b;
+    color:#ff00bb;
 }
 
 /* Fade-In Animations */
@@ -309,7 +310,7 @@ body, html {
         position:absolute;
         top:0;
         height:auto;
-        left:4rem;
+        left: 4.5rem;
         width:1100px;
     }
     
@@ -548,7 +549,7 @@ body, html {
 }
 
 .footer__breadcrumbs a {
-    color: #230556;
+    color: #5d00ff;
     text-decoration: none;
 }
 
@@ -597,7 +598,7 @@ body, html {
 }
 
 .footer__column ul li a {
-    color: #600d46;
+    color: #8f0877;
     text-decoration: none;
     font-size: 0.875rem;
 }
