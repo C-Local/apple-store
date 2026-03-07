@@ -3,7 +3,7 @@
 body, html {
     margin: 0;
     padding: 0;
-    background: linear-gradient(90deg, rgb(106, 241, 96) 0%, rgb(71, 222, 60) 100%);
+    background: #F5DBCB;
     font-family: 'Open Sans', sans-serif;
     color:#11071f;
     scroll-behavior: smooth;
@@ -18,7 +18,7 @@ body, html {
     padding: 1rem;
     margin: auto;
     max-width: 1200px;
-    color:#a90707;
+    color:#629362;
 }
 
 .header__left-column {
@@ -63,15 +63,12 @@ body, html {
 }
 
 .header__logo__image {
-    width: 2rem;
-    height: 2rem;
-    border-radius: 0.3rem;
+    width: 2.5rem;
+    height: 2.5rem;
 }
 
 .header__logo__text {
-    margin-left: 0.3rem;
-    font-size: 1.4rem;
-    padding-top: 0.25rem;
+    font-size: 1.2rem;
     font-weight: 500;
 }
 
@@ -79,7 +76,6 @@ body, html {
     display:flex;
     position: relative;
     align-items: center;
-    padding-top: 0.5rem;
     gap:1rem;
 }
 
@@ -92,12 +88,12 @@ body, html {
 }
 
 .header__right-column i {
-    color: #4034ae;
+    color: #7EB77F;
     font-size: 1.7rem;
 }
 
 .header__right-column i:hover {
-    color: #1f08ef;
+    color: #7EB77F;
     cursor:pointer;
 }
 
@@ -130,18 +126,17 @@ body, html {
 .nav {
     display: flex;
     gap: 1.5rem;
-    padding-top: 0.25rem;
 }
 
 .nav__link {
-    color: #e40d92;
+    color: #F92A82;
     font-weight: 1000;
     font-size: 29px;
     text-decoration:none;
 }
 
 .nav__link:hover {
-    color:#ff00bb;
+    color:#F92A82;
 }
 
 /* Fade-In Animations */
@@ -192,11 +187,26 @@ body, html {
     max-width: 800px;
     z-index:1;
     text-align: center;
-    color: #00fff2;
+    color: rgb(239, 255, 240);
+}
+
+.hero__title, .hero__subtitle {
+    padding: 8px;
+    background: linear-gradient(90deg, #12d8fa, #eea42c);
+    border-radius: 16px;
+    width: 400px;
 }
 
 .hero__description, .hero__price {
-    color:#000000;
+    background: linear-gradient(90deg, #12d8fa, #eea42c);
+    padding: 7px;
+    border-radius: 16px;
+    border-color: #11071f;
+    border-width: 1.5px;
+}
+
+.hero__price {
+    width: 199px;
 }
 
 @media screen and (min-width: 600px) {
@@ -280,6 +290,8 @@ body, html {
     text-align:center;
     transition: background 0.3s ease-in-out;
     margin-top:3rem;
+    height: 26px;
+    width: 26px;
 }
 
 .hero__playbutton i:before {
@@ -549,7 +561,7 @@ body, html {
 }
 
 .footer__breadcrumbs a {
-    color: #5d00ff;
+    color: #ED7B84;
     text-decoration: none;
 }
 
