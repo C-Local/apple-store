@@ -1,4 +1,4 @@
-# Apple Pro
+# Apple Store
 
 A product landing page for a fictional piece of fruit, presented in the style of a premium technology launch. It is built with HTML and CSS only, including the video popup and basket dropdown.
 
